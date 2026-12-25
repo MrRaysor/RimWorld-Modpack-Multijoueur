@@ -1,0 +1,4 @@
+# Octets exacts : CRLF pour cmd, BOM UTF-8 pour Windows PowerShell 5.1.
+*.bat -text
+*.ps1 -text
+*.txt -text
